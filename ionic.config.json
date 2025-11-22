@@ -1,0 +1,7 @@
+{
+  "name": "api-crypto-app-ts",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
